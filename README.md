@@ -648,10 +648,7 @@ This allows users to process different input images and specify custom output lo
 
 The following comparison demonstrates the original RGB image and the grayscale results produced by both CPU and GPU processing.
 
-![CPU and GPU Image Comparison](results/image_comparison.png)
-
 ### Generated Output Files
-
 
 
 
