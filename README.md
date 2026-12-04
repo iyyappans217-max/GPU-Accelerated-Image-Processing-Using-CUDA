@@ -416,11 +416,12 @@ Verification      : PASSED
 
 ### 📸 Generated Output Files
 
-| Output File | Description |
-|---|---|
-| `cpu_output.pgm` | Grayscale image generated using CPU |
-| `gpu_output.pgm` | Grayscale image generated using NVIDIA GPU |
-| `image_comparison.png` | Visual comparison of the original and processed images |
+<img width="1082" height="679" alt="image" src="https://github.com/user-attachments/assets/bba370c3-e828-4087-aee2-c7a0239ff2fd" />
+
+<img width="1083" height="666" alt="image" src="https://github.com/user-attachments/assets/8bc1b9ef-99c9-47b2-9c4c-05f0a46d557c" />
+
+<img width="5400" height="1800" alt="image_comparison" src="https://github.com/user-attachments/assets/17e2bb6a-d301-439e-b0c0-8fe271f0a66b" />
+
 
 ### ✅ Verification Summary
 
